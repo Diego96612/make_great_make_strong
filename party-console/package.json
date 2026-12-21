@@ -1,0 +1,26 @@
+{
+  "name": "party-console",
+  "version": "1.0.0",
+  "description": "手機當手把的派對遊戲主機，人數不限，內建原創多人卡丁車《旋風卡丁》",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "npm run test:unit && npm run test:functional && npm run test:e2e",
+    "test:unit": "node --test \"tests/unit/*.test.js\"",
+    "test:functional": "node --test \"tests/functional/*.test.js\"",
+    "test:e2e": "node --test --test-concurrency=1 \"tests/e2e/*.test.js\"",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-include=server/** --test-coverage-include=public/games/** \"tests/unit/*.test.js\" \"tests/functional/*.test.js\""
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

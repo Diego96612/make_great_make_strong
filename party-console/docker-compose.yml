@@ -1,0 +1,14 @@
+services:
+  party-console:
+    build: .
+    image: party-console:latest
+    container_name: party-console
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      # 手機掃 QR Code 要連的網址，例如 http://192.168.1.20:3000（start 腳本會自動填）
+      - PUBLIC_URL=${PUBLIC_URL:-}
+      - HOST_IP=${HOST_IP:-}
+      # 0 代表不限人數
+      - MAX_PLAYERS=${MAX_PLAYERS:-0}
+    restart: unless-stopped
