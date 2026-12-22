@@ -1,8 +1,0 @@
-node_modules
-tests
-coverage
-.git
-.env
-*.md
-start.*
-stop.*
