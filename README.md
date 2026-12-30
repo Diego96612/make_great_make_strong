@@ -152,4 +152,4 @@ AI 呼叫、相機、相簿、PDF 含照片、分享、各畫面排版，目前*
 
 ## 試玩回饋對照圖
 
-`試玩回饋對照圖/` 是《旋風卡丁》修改前後的截圖（手機版黑牆、道具箱），遊戲本身在 [multiple_player_game](https://github.com/Diego96612/multiple_player_game)。
+`試玩回饋對照圖/` 是《旋風卡丁》修改前後的截圖（手機版黑牆、道具箱、手機按鍵、圓形道具框、賽道加寬、食人花與丟道具的動作），遊戲本身在 [multiple_player_game](https://github.com/Diego96612/multiple_player_game)。
